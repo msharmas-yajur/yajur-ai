@@ -399,3 +399,75 @@ covered:
     title: "People must remain in control of the future"
     date: 2026-11-30
     edition: 2026-12-01
+  # --- Edition 10: 2026-12-06 ---
+  # Anthropic
+  - company: Anthropic
+    url: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+    title: "Joint statement on transition to post-quantum cryptography"
+    date: 2026-12-02
+    edition: 2026-12-06
+  - company: Anthropic
+    url: https://www.anthropic.com/news/joint-statement-cryptography
+    title: "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    date: 2026-12-05
+    edition: 2026-12-06
+  # OpenAI
+  - company: OpenAI
+    url: https://openai.com/index/openai-aws-reinvent-2026
+    title: "OpenAI and AWS expand partnership at re:Invent — GPT-6 Cyber on Bedrock, $25M in credits, joint cyber engineering"
+    date: 2026-12-01
+    edition: 2026-12-06
+  - company: OpenAI
+    url: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+    title: "Bringing Dots to more people in ChatGPT — rolls out to all Plus subscribers worldwide"
+    date: 2026-12-02
+    edition: 2026-12-06
+  - company: OpenAI
+    url: https://openai.com/index/expanding-our-salesforce-partnership
+    title: "OpenAI and Salesforce expand partnership — Salesforce workflows in ChatGPT and Dots"
+    date: 2026-12-02
+    edition: 2026-12-06
+  - company: OpenAI
+    url: https://openai.com/index/expanding-ai-access-california-government
+    title: "Expanding AI access for California's public servants — statewide zero-fee ChatGPT agreement"
+    date: 2026-12-04
+    edition: 2026-12-06
+  - company: OpenAI
+    url: https://openai.com/index/joint-statement-recent-advances-cryptography
+    title: "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    date: 2026-12-05
+    edition: 2026-12-06
+  # Google (Gemini / DeepMind)
+  - company: Google
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+    title: "Introducing Gemini 4 Live and Gemini 4 Live Translate — 0.39s latency, 3x faster, 70+ languages"
+    date: 2026-12-02
+    edition: 2026-12-06
+  - company: Google
+    url: https://wisevoter.com/world/us/2026/12/05/google-samsung-intelligent-eyewear-consumer-launch
+    title: "Google and Samsung intelligent eyewear with Gemini 4 Live — available December 10, from $395"
+    date: 2026-12-05
+    edition: 2026-12-06
+  # SpaceX
+  - company: SpaceX
+    url: https://www.space.com/space-exploration/launches-spacecraft/things-are-going-super-well-at-39a-spacex-gearing-up-to-launch-starship-from-florida-for-1st-time
+    title: "SpaceX Florida Pad 39A enters acceptance and activation testing for Starship — first Florida Starship launch approaching"
+    date: 2026-12-01
+    edition: 2026-12-06
+  # Groq
+  - company: Groq
+    url: https://datacentremagazine.com/news/groq-appoints-ex-google-cloud-gm-sachin-gupta-as-ceo
+    title: "Groq names Sachin Gupta (ex-Google Cloud VP/GM) as CEO"
+    date: 2026-12-02
+    edition: 2026-12-06
+  # Cursor / Grok Build
+  - company: Cursor
+    url: https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/
+    title: "Cursor rebrands as Grok Build — SpaceX renames Cursor, rebuilt Agents Window in open beta, 3-10x faster"
+    date: 2026-11-30
+    edition: 2026-12-06
+  - company: Cursor
+    url: https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor
+    title: "OpenAI keeps its models in Grok Build via new SpaceX deal — Astra models added to terminal"
+    date: 2026-12-02
+    edition: 2026-12-06
