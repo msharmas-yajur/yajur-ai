@@ -471,3 +471,63 @@ covered:
     title: "OpenAI keeps its models in Grok Build via new SpaceX deal — Astra models added to terminal"
     date: 2026-12-02
     edition: 2026-12-06
+  # --- Edition 11: 2026-12-16 ---
+  # Anthropic
+  - company: Anthropic
+    url: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+    title: "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine"
+    date: 2026-12-15
+    edition: 2026-12-16
+  - company: Anthropic
+    url: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+    title: "Policy principles for embedding independent evaluators in frontier AI companies"
+    date: 2026-12-15
+    edition: 2026-12-16
+  - company: Anthropic
+    url: https://www.anthropic.com/news/risk-report-updates
+    title: "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+    date: 2026-12-10
+    edition: 2026-12-16
+  # OpenAI
+  - company: OpenAI
+    url: https://deploymentsafety.openai.com/gpt-6-3-astra
+    title: "Introducing GPT-6.3 Astra — flagship model with persistent 24-hour reasoning mode and native audio/video"
+    date: 2026-12-11
+    edition: 2026-12-16
+  - company: OpenAI
+    url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    title: "ChatGPT Skydive — on-screen agent control for macOS (Pro), points at and edits UI elements directly"
+    date: 2026-12-14
+    edition: 2026-12-16
+  - company: OpenAI
+    url: https://openai.com/news/product-releases/chatgpt-health-labcorp-quest
+    title: "ChatGPT Health — Labcorp and Quest lab-results integration, Zocdoc appointment booking (US)"
+    date: 2026-12-09
+    edition: 2026-12-16
+  # Google (Gemini / DeepMind)
+  - company: Google
+    url: https://x.com/GoogleDeepMind/status/2131026645905551768
+    title: "AlphaFold Kinome — predicts kinase-substrate relationships across 372 candidates, free for non-commercial research"
+    date: 2026-12-10
+    edition: 2026-12-16
+  - company: Google
+    url: https://x.com/GoogleAI/status/2131399907919426034
+    title: "Nano Banana 3 — image generation model with layered SVG editing workflow via Gemini API and Google Flow"
+    date: 2026-12-08
+    edition: 2026-12-16
+  - company: Google
+    url: https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2
+    title: "Gemini Decision 2 — ties for first on Artificial Analysis Decision Index (79); available via Gemini Decisions API"
+    date: 2026-12-15
+    edition: 2026-12-16
+  # SpaceX
+  - company: SpaceX
+    url: https://ts2.tech/en/spacex-targets-december-20-for-starship-launch-with-24-starlink-v3-satellites/
+    title: "Starship Flight 16 targets December 20 — 24 V3 Starlinks, 75-min window at 21:00 UTC from Starbase Texas"
+    date: 2026-12-16
+    edition: 2026-12-16
+  - company: SpaceX
+    url: https://www.spacex.com/launches
+    title: "USSF-491 Falcon 9 from Vandenberg SLC-4E — national security payload, December 16"
+    date: 2026-12-16
+    edition: 2026-12-16
