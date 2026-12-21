@@ -531,3 +531,43 @@ covered:
     title: "USSF-491 Falcon 9 from Vandenberg SLC-4E — national security payload, December 16"
     date: 2026-12-16
     edition: 2026-12-16
+  # --- Edition 12: 2026-12-21 ---
+  # Anthropic
+  - company: Anthropic
+    url: https://www.anthropic.com/conjectures
+    title: "Introducing Claude Conjectures — biology catalog from agent genomics search, up to $100M in grants"
+    date: 2026-12-17
+    edition: 2026-12-21
+  - company: Anthropic
+    url: https://www.anthropic.com/news/expanding-safeguards-ai-research
+    title: "Expanding our safeguards on AI research — block LLM pretraining research on next Opus model"
+    date: 2026-12-18
+    edition: 2026-12-21
+  - company: Anthropic
+    url: https://www.anthropic.com/news/model-hardware-standard-arm
+    title: "Advancing the Model Hardware Standard with Arm"
+    date: 2026-12-16
+    edition: 2026-12-21
+  # OpenAI
+  - company: OpenAI
+    url: https://openai.com/index/introducing-gpt-live-1-2
+    title: "GPT-Live-1.2 — full-duplex live video voice model, default for paid ChatGPT plans"
+    date: 2026-12-18
+    edition: 2026-12-21
+  - company: OpenAI
+    url: https://developers.openai.com/api/docs/changelog#fine-tuning-shutdown
+    title: "Self-serve fine-tuning API shut down; ChatGPT Chat and Work tabs merged"
+    date: 2026-12-15
+    edition: 2026-12-21
+  # Google (Gemini / DeepMind)
+  - company: Google
+    url: https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498
+    title: "Gemini Titanium — cybersecurity-focused frontier model (secondary source, unverified)"
+    date: 2026-12-17
+    edition: 2026-12-21
+  # SpaceX
+  - company: SpaceX
+    url: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+    title: "Starship Flight 16 scrubbed Dec 20 on ground-side propellant leak; retry targeted Dec 21"
+    date: 2026-12-20
+    edition: 2026-12-21
