@@ -13,7 +13,7 @@ sitemap: false
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@8.1.9/babel.min.js"></script>
 <script src="https://cdn.sheetjs.com/xlsx-0.20.0/package/dist/xlsx.full.min.js"></script>
 <style>
 /* ═══════════════════════════════════════════════════════════
@@ -1101,7 +1101,31 @@ table.rt tr.sum-row td.td-lbl {
 </style>
 </head>
 <body>
-<div id="root"></div>
+<!-- Static content for crawlers, link previews and browsers where the app cannot load.
+     React replaces everything inside #root when it mounts. -->
+<div id="root">
+  <header class="nhs-header">
+    <div class="nhs-header-logo">SSSIHMS</div>
+    <div class="nhs-header-service">
+      <span class="nhs-header-service-name">Nursing Rotation Roster</span>
+      <span class="nhs-header-service-sub">PSNL Clinical Scheduler · SSSIHL College of Nursing</span>
+    </div>
+  </header>
+  <main class="nhs-page">
+    <div class="nhs-empty">
+      <h1 class="nhs-empty-title">Nursing Clinical Rotation Roster</h1>
+      <p class="nhs-empty-sub">Builds a clinical rotation schedule for a group of nursing students, covering morning, evening, general and night shifts, night offs, days off and public holidays.</p>
+      <div class="nhs-steps">
+        <div class="nhs-step"><div class="nhs-step-num">1</div><span>Set institution details, dates and student names in Setup</span></div>
+        <div class="nhs-step"><div class="nhs-step-num">2</div><span>Configure clinical area names in Clinical Areas</span></div>
+        <div class="nhs-step"><div class="nhs-step-num">3</div><span>Add any public holidays in Holidays</span></div>
+        <div class="nhs-step"><div class="nhs-step-num">4</div><span>Click Generate — the full roster appears here</span></div>
+        <div class="nhs-step"><div class="nhs-step-num">5</div><span>Print to A3 landscape or download as Excel</span></div>
+      </div>
+      <noscript><p class="nhs-empty-sub"><strong>This tool needs JavaScript.</strong> Please turn it on and reload the page.</p></noscript>
+    </div>
+  </main>
+</div>
 <script type="text/babel">
 const { useState, useCallback, useEffect } = React;
 
