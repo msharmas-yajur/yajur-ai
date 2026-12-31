@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31
+
+- post: Frontier Signal — 2026-12-31 roundup
+
+
 ## 2026-12-26
 
 - post: Frontier Signal — 2026-12-26 roundup
