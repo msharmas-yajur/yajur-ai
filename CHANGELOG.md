@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26
+
+- post: Frontier Signal — 2026-12-26 roundup
+
+
 ## 2026-12-24
 
 - fix(roster): show page content without JavaScript and pin Babel
